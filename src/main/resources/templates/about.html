@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="base::layout(~{::section})">
+	
+<head>
+  <meta charset="UTF-8">
+  <title th:text="${title}">About | Smart Contact Manager</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #d0e8f2, #ffffff);
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .about-container {
+      max-width: 1100px;
+      width: 95%;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+      padding: 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      border-radius: 20px;
+      padding: 60px 40px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      width: 100%;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      opacity: 0.95;
+    }
+
+    /* Features Section */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      width: 100%;
+    }
+    .feature-card {
+      background: white;
+      border-radius: 15px;
+      padding: 30px 20px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    .feature-card i {
+      font-size: 2.5rem;
+      color: #0077b6;
+      margin-bottom: 15px;
+    }
+    .feature-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+    .feature-card p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    /* Timeline Section */
+    .timeline {
+      background: #fff;
+      border-radius: 20px;
+      padding: 50px 30px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      width: 100%;
+    }
+    .timeline h2 {
+      color: #0077b6;
+      margin-bottom: 35px;
+    }
+    .timeline-step {
+      margin-bottom: 30px;
+    }
+    .timeline-step i {
+      font-size: 2rem;
+      color: #00b4d8;
+      margin-bottom: 10px;
+    }
+    .timeline-step h4 {
+      font-size: 1.2rem;
+      margin: 5px 0;
+    }
+    .timeline-step p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    /* Extra Section - Mission */
+    .mission {
+      background: linear-gradient(135deg, #00b4d8, #90e0ef);
+      color: white;
+      border-radius: 20px;
+      padding: 50px 30px;
+      width: 100%;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+    .mission h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+    .mission p {
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    
+
+    @media(max-width: 768px){
+      .hero h1 { font-size: 2.2rem; }
+      .feature-card h3 { font-size: 1.1rem; }
+      .timeline h2 { font-size: 1.5rem; }
+      .mission h2 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="about-container">
+
+    <!-- Hero -->
+    <section class="hero">
+      <h1>About Smart Contact Manager</h1>
+      <p>
+        Manage your contacts in a smarter, safer, and faster way.  
+        Designed for professionals, teams, and anyone who values organized networking.
+      </p>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <div class="feature-card">
+        <i class="fas fa-lock"></i>
+        <h3>Secure & Private</h3>
+        <p>All your contacts are encrypted and protected with enterprise-level security.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-bolt"></i>
+        <h3>Lightning Fast</h3>
+        <p>Search, filter, and access contacts instantly without delays.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-users"></i>
+        <h3>Smart Organization</h3>
+        <p>Group, tag, and manage relationships effortlessly.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-cloud-upload-alt"></i>
+        <h3>Cloud Backup</h3>
+        <p>Sync and access your contacts securely from anywhere.</p>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline">
+      <h2>How It Works</h2>
+      <div class="timeline-step">
+        <i class="fas fa-user-plus"></i>
+        <h4>1. Add Contacts</h4>
+        <p>Add profiles, images, notes, and all relevant information.</p>
+      </div>
+      <div class="timeline-step">
+        <i class="fas fa-layer-group"></i>
+        <h4>2. Organize</h4>
+        <p>Group by tags, categories, or relationships for easy access.</p>
+      </div>
+      <div class="timeline-step">
+        <i class="fas fa-bell"></i>
+        <h4>3. Stay Updated</h4>
+        <p>Get reminders and notifications for birthdays, meetings, and tasks.</p>
+      </div>
+      <div class="timeline-step">
+        <i class="fas fa-chart-line"></i>
+        <h4>4. Manage Smarter</h4>
+        <p>Track, analyze, and engage with your contacts efficiently.</p>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+      <h2>Our Mission</h2>
+      <p>
+        To empower users with a smart, secure, and intuitive platform to manage their professional 
+        and personal contacts efficiently. We believe in seamless organization, data security, 
+        and smarter communication for everyone.
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2025 Smart Contact Manager. All rights reserved.</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

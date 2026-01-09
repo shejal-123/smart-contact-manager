@@ -1,0 +1,22 @@
+# Java / Spring Boot
+/target
+*.class
+*.log
+.env
+
+# Maven
+/.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+/.idea
+/.vscode
+.classpath
+.project
+.settings/
+
+# Node / Frontend
+/node_modules
+package-lock.json
+
+# OS
+.DS_Store
